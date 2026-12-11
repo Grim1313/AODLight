@@ -1,3 +1,0 @@
-- Battery icon on the always-on display while charging
-- Motion is the default animation for new installs
-- APK about 80% smaller (10 MB to 2 MB) with R8

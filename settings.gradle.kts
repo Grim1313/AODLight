@@ -11,5 +11,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "AODLed"
+rootProject.name = "AODLight"
 include(":app")

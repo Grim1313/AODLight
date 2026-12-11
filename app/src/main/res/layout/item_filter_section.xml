@@ -9,15 +9,15 @@
     android:paddingEnd="12dp"
     android:paddingTop="8dp">
 
-    <!-- Invisible on the "All apps" row, which doesn't fold, so the titles still line up -->
+    <!-- Only foldable sections need an arrow. -->
     <ImageView
         android:id="@+id/arrow"
         android:layout_width="24dp"
         android:layout_height="24dp"
-        android:layout_marginEnd="8dp"
+        android:layout_marginEnd="4dp"
         android:importantForAccessibility="no"
         android:src="@drawable/ic_expand"
-        android:visibility="invisible"
+        android:visibility="gone"
         app:tint="?attr/colorPrimary" />
 
     <TextView
@@ -33,6 +33,9 @@
         style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
         android:text="@string/filter_select_all" />
 
     <Button
@@ -40,5 +43,8 @@
         style="@style/Widget.Material3.Button.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
         android:text="@string/filter_select_none" />
 </LinearLayout>

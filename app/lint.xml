@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Russian currently covers system menu paths. The main UI is in English. -->
+    <issue id="MissingTranslation">
+        <ignore path="src/main/res/values/strings.xml" regexp="is not translated in &quot;ru&quot; \(Russian\)$" />
+    </issue>
+</lint>

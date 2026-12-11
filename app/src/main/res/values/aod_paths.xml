@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aod_path_oplus">Home screen, Lock screen &amp; style → Always-On Display</string>
+    <string name="aod_path_samsung">Lock screen and AOD → Always On Display</string>
+    <string name="aod_path_xiaomi">Personalization → Always-on display</string>
+    <string name="aod_path_vivo">Home screen, lock screen &amp; wallpaper → Always On Display</string>
+    <string name="aod_path_pixel">Display &amp; touch → Always-on display</string>
+    <string name="aod_path_pixel_legacy">Display → Lock screen → Always show time and info</string>
+    <string name="aod_path_motorola">Home &amp; lock screen → Lock screen → Sleep display → Always On Display</string>
+    <string name="aod_path_nothing">Lock screen → Always show basic info of lock screen</string>
+    <string name="aod_path_generic">Search Settings for “Always-on display”.</string>
+</resources>

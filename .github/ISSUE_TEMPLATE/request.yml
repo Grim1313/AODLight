@@ -1,12 +1,11 @@
 name: Feature request
-description: Suggest something new, or a change to how AODLed works.
+description: Suggest something new, or a change to how AODLight works.
 title: "[Feature request] "
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for the idea! Please use one issue per idea, and check the open issues first in case it's already there.
-        AODLed is meant to be a black screen with a small light, so ideas that bring back the phone's normal always-on display are out of scope.
 
   - type: dropdown
     id: area
@@ -26,7 +25,7 @@ body:
     id: problem
     attributes:
       label: What's missing or annoying today?
-      description: When does AODLed fall short for you?
+      description: When does AODLight fall short for you?
       placeholder: "Every app's notifications turn the light on, even ones I don't care about."
     validations:
       required: true
@@ -34,7 +33,7 @@ body:
   - type: textarea
     id: idea
     attributes:
-      label: What would you like AODLed to do?
+      label: What would you like AODLight to do?
       placeholder: "Let me choose which apps turn the light on."
     validations:
       required: true

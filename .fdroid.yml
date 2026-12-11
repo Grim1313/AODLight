@@ -1,0 +1,28 @@
+Categories:
+  - Notification
+  - System
+  - Theming
+License: GPL-3.0-or-later
+AuthorName: Grim1313
+SourceCode: https://github.com/Grim1313/AODLight
+
+AutoName: AODLight
+
+RepoType: git
+Repo: https://github.com/Grim1313/AODLight.git
+Binaries: https://github.com/Grim1313/AODLight/releases/download/v%v/AODLight-%v-release.apk
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 15
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AllowedAPKSigningKeys: 6cb921a9daec606377be77cbd3f607866c55ff65226e8b22fa01f584d58ca071
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 15

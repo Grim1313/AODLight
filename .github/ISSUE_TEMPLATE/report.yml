@@ -1,5 +1,5 @@
 name: Bug or device report
-description: Something doesn't work, or tell us how AODLed runs on your phone.
+description: Something doesn't work, or tell us how AODLight runs on your phone.
 title: "[Bug/Device report] "
 body:
   - type: markdown
@@ -25,9 +25,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: AODLed version
-      description: Shown in AODLed under About.
-      placeholder: "0.1"
+      label: AODLight version
+      description: Shown in AODLight under About.
+      placeholder: "1.0.0"
     validations:
       required: true
 
@@ -38,7 +38,6 @@ body:
       options:
         - GitHub
         - Obtainium
-        - F-Droid
         - Built from source
     validations:
       required: true
@@ -62,7 +61,7 @@ body:
 
   - type: markdown
     attributes:
-      value: "**Status card in AODLed:** what each row says."
+      value: "**Status card in AODLight:** what each row says."
 
   - type: dropdown
     id: status_listener
@@ -122,7 +121,7 @@ body:
   - type: dropdown
     id: screen
     attributes:
-      label: Send a test notification from AODLed, don't open it, then lock the phone. The screen shows
+      label: Send a test notification from AODLight, don't open it, then lock the phone. The screen shows
       options:
         - The light
         - The phone's normal always-on display
@@ -184,6 +183,6 @@ body:
         adb shell settings get global zen_mode
         adb shell "dumpsys power | grep -E 'mWakefulness=|mDozeScreenState'"
         adb shell "dumpsys display | grep -m3 -E 'mScreenState|mActualState'"
-        adb shell "dumpsys window windows | grep -iE 'AODLed|dream'"
+        adb shell "dumpsys window windows | grep -iE 'AODLight|dream'"
         ```
       render: shell

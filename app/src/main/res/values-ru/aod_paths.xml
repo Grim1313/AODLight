@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aod_path_oplus">Главный экран, экран блокировки и стиль → Всегда включенный дисплей</string>
+    <string name="aod_path_samsung">Экран блокировки и AOD → Always On Display</string>
+    <string name="aod_path_xiaomi">Персонализация → Активный экран</string>
+    <string name="aod_path_vivo">Главный экран, экран блокировки и обои → Всегда включенный экран</string>
+    <string name="aod_path_pixel">Экран и сенсорное управление → Всегда включённый экран</string>
+    <string name="aod_path_pixel_legacy">Экран → Экран блокировки → Всегда показывать время и информацию</string>
+    <string name="aod_path_motorola">Главный экран и экран блокировки → Экран блокировки → Экран в спящем режиме → Всегда включённый дисплей</string>
+    <string name="aod_path_nothing">Экран блокировки → Всегда показывать основную информацию на экране блокировки</string>
+    <string name="aod_path_generic">Найдите «Всегда включённый дисплей» в настройках телефона.</string>
+</resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AODLed</string>
+    <string name="app_name">AODLight</string>
     <string name="style_ring">Ring</string>
     <string name="style_dot">Dot</string>
     <string name="style_edges">Edges</string>
@@ -61,11 +61,20 @@
     <string name="filter_allow_deleted">Allow list deleted</string>
     <string name="filter_ignore_deleted">Ignore list deleted</string>
     <string name="setting_battery_icon">Battery icon while charging</string>
+    <string name="setting_system_aod">Show system AOD clock and icons</string>
+    <string name="app_colours">Choose colours by app</string>
+    <string name="filter_selected">Selected apps</string>
+    <string name="no_matching_apps">No matching apps</string>
+    <string name="help_cycle_description">Notification colour cycle help</string>
+    <string name="help_cycle">Ripple uses one colour for each burst of three rings. Pulse changes colour with each flash. Other effects change every 3 seconds. Matching colours share a turn.</string>
+    <string name="cycle_colours">Cycle through notification colours</string>
+    <string name="colour_automatic">Automatic</string>
+    <string name="search_apps">Search apps</string>
     <string name="setting_other_profiles">Include other profiles\' apps</string>
     <string name="other_profiles_off_title">Leave out other profiles\' apps?</string>
     <plurals name="other_profiles_off_message">
-        <item quantity="one">This removes %d Private Space or work profile app from your lists.</item>
-        <item quantity="other">This removes %d Private Space or work profile apps from your lists.</item>
+        <item quantity="one">This clears the filters and custom colour for %d Private Space or work profile app.</item>
+        <item quantity="other">This clears the filters and custom colours for %d Private Space or work profile apps.</item>
     </plurals>
     <string name="other_profiles_off">Leave out</string>
     <string name="setting_light_off">Light off</string>
@@ -85,13 +94,36 @@
     <string name="colour_low_contrast">Hard to see on the always-on display</string>
     <string name="about">About</string>
     <string name="about_version">Version %1$s</string>
-    <string name="about_links">Source code: https://github.com/7Ds7/AODLed\n\nhttps://binaryunit.com</string>
+    <string name="about_links">Source: https://github.com/Grim1313/AODLight\n\nBased on AODLed by BinaryUnit: https://github.com/7Ds7/AODLed</string>
     <string name="close">Close</string>
     <string name="enabled">Enabled</string>
     <!-- Keeps the visible label in the name, so voice control can still say "tap Enabled" -->
-    <string name="enabled_description">AODLed enabled</string>
-    <string name="test_notification">Send test notification</string>
-    <string name="test_sent">Test notification sent. Lock the screen to see the light.</string>
+    <string name="enabled_description">AODLight enabled</string>
+    <string name="test_notification">Test notification in 5 seconds</string>
+    <string name="test_result">Last test · %1$s\n%2$s Sent   %3$s Received\n%4$s AOD detected   %5$s Draw requested\n— = not observed</string>
+    <string name="notification_timeout">Notification light timeout</string>
+    <string name="timeout_value">Light timeout · %1$s</string>
+    <string name="timeout_unlimited">Unlimited</string>
+    <plurals name="timeout_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="test_scheduled">Lock the screen now. The test will arrive in 5 seconds.</string>
+    <string name="test_pending">A test is already scheduled. Lock the screen now.</string>
+    <string name="test_permission_needed">Allow notifications for AODLight to send a test.</string>
+    <string name="test_blocked">Last test · %1$s\n%2$s</string>
+    <string name="test_app_off">The test could not run because AODLight was switched off.</string>
+    <string name="test_enable">Turn on AODLight</string>
+    <string name="test_open_notifications">Open notification settings</string>
+    <string name="test_open_channel">Open Test channel settings</string>
+    <string name="test_channel_off">The Test notification channel was turned off.</string>
+    <string name="test_channel_quiet">The Test channel was set to low importance. Set it to Default or higher so the light can respond.</string>
+    <string name="test_listener_access">AODLight did not have notification access.</string>
+    <string name="test_listener_disconnected">Notification access was granted, but the listener was disconnected.</string>
+    <string name="test_reconnect">Reconnect listener</string>
+    <string name="test_rebind_requested">Reconnection requested. Try the test again.</string>
+    <string name="test_accessibility_off">The AODLight accessibility service was turned off, so it could not draw the light.</string>
+    <string name="test_post_denied">Android denied the request to post the test notification.</string>
     <string name="help">Help</string>
     <string name="help_status_description">Status help</string>
     <string name="help_other_profiles_description">Other profiles help</string>
@@ -100,9 +132,13 @@
     <string name="help_respect_dnd_description">Do Not Disturb help</string>
     <!-- Spoken name of an option button, e.g. "Animation: Off", so it makes sense when reached on its own -->
     <string name="option_description">%1$s: %2$s</string>
-    <string name="help_status">AODLed needs all of these turned on to work. Tap any that\'s off to fix it.</string>
+    <string name="help_status">Tap Status to see all four checks. Items that need attention are always shown. Tap an item to open its Android settings.</string>
+    <string name="status_ready">All ready</string>
+    <string name="status_attention">Needs attention</string>
+    <string name="status_expanded">Expanded</string>
+    <string name="status_collapsed">Collapsed</string>
     <string name="help_filter"><b>All:</b> every app turns the light on. Silent and ongoing notifications, like music, downloads or navigation, never do.\n\n<b>Allow list:</b> only the apps you check turn it on. New apps stay off until you check them.\n\n<b>Ignore list:</b> every app turns it on except the ones you check.\n\nApps from Private Space or a work profile appear in the list after their first notification, while Include other profiles\' apps is on.\n\nThe test notification always turns the light on.</string>
-    <string name="help_other_profiles">When on, AODLed remembers the names of Private Space and work profile apps after their first notification, so you can add them to the Allow or Ignore list.\n\nApps you tick are saved with your settings and included in backups.\n\nTurning it off forgets the remembered names and removes those apps from your lists.</string>
+    <string name="help_other_profiles">When on, AODLight remembers the names of Private Space and work profile apps after their first notification, so you can add them to the Allow or Ignore list.\n\nApps you tick are saved with your settings and included in backups.\n\nTurning it off forgets the remembered names and removes those apps from your lists.</string>
     <string name="help_light_off"><b>When dismissed:</b> the light stays on until you clear the notification.\n\n<b>On unlock:</b> the light goes off as soon as you unlock the phone, even if the notification is still there. It comes back with the next new notification.</string>
     <string name="help_respect_dnd"><b>Respect:</b> only notifications that Do Not Disturb lets through turn the light on.\n\n<b>Ignore:</b> the light also comes on for notifications Do Not Disturb silences.\n\nThe test notification always turns it on.</string>
     <string name="status_listener">Notification access</string>
@@ -111,14 +147,13 @@
     <string name="status_aod">Always-on display</string>
     <string name="status_ok">On</string>
     <string name="status_missing">Off · tap to fix</string>
-    <string name="status_unknown">Unknown · look for Always-on display in Settings → Display</string>
-    <string name="status_aod_needed">AODLed needs an always-on display to work, usually on an OLED screen.</string>
-    <string name="status_unknown_oneui">Unknown · look for Always On Display in Settings → Lock screen and AOD</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="status_aod_needed">AODLight needs an always-on display to work, usually on an OLED screen.</string>
     <string name="status_aod_tap_to_show">Tap to show: the light only appears for a few seconds after a tap. Set Always On Display to Show always.</string>
     <string name="status_aod_scheduled">Scheduled: the light only appears while the always-on display\'s schedule is on.</string>
     <string name="test_channel">Test</string>
-    <string name="test_title">AODLed test</string>
-    <string name="test_text">Lock the phone to see the light. Dismiss this to turn it off.</string>
+    <string name="test_title">AODLight test</string>
+    <string name="test_text">Dismiss this notification to turn off the test light.</string>
     <string-array name="palette_names">
         <item>White</item>
         <item>Red</item>

@@ -1,0 +1,1 @@
+First AODLight release. Customize your always-on notification light with per-app colours, a light timeout and support for the system AOD clock.

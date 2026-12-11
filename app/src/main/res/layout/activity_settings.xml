@@ -34,40 +34,76 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <TextView
-                style="@style/AODLed.SectionHeader"
-                android:layout_marginBottom="0dp"
-                android:text="@string/section_status" />
-            <ImageButton
-                android:id="@+id/help_status"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
-                android:background="?attr/actionBarItemBackground"
-                android:contentDescription="@string/help_status_description"
-                android:padding="12dp"
-                android:scaleType="fitCenter"
-                android:src="@drawable/ic_help"
-                app:tint="?attr/colorOnSurfaceVariant" />
-        </LinearLayout>
-
         <com.google.android.material.card.MaterialCardView
             style="?attr/materialCardViewFilledStyle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="16dp">
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp">
 
             <LinearLayout
-                android:id="@+id/status_rows"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical" />
+                android:orientation="vertical">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:id="@+id/status_toggle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="48dp"
+                        android:minHeight="52dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="0dp"
+                        android:background="?attr/selectableItemBackground"
+                        android:accessibilityHeading="true"
+                        android:focusable="true">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/section_status"
+                            android:textAppearance="?attr/textAppearanceTitleSmall"
+                            android:textColor="?attr/colorPrimary" />
+                        <TextView
+                            android:id="@+id/status_verdict"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:paddingHorizontal="8dp"
+                            android:gravity="end"
+                            android:textAppearance="?attr/textAppearanceBodyMedium" />
+                        <ImageView
+                            android:id="@+id/status_arrow"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_expand"
+                            app:tint="?attr/colorOnSurfaceVariant" />
+                    </LinearLayout>
+                    <ImageButton
+                        android:id="@+id/help_status"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_gravity="end|center_vertical"
+                        android:background="?attr/actionBarItemBackground"
+                        android:contentDescription="@string/help_status_description"
+                        android:padding="12dp"
+                        android:src="@drawable/ic_help"
+                        app:tint="?attr/colorOnSurfaceVariant" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:id="@+id/status_rows"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
     <!-- Greyed out while AODLed is off -->
@@ -164,6 +200,46 @@
                 android:text="@string/colour_fixed" />
         </com.google.android.material.button.MaterialButtonToggleGroup>
 
+        <Button
+            android:id="@+id/app_colours"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:text="@string/app_colours" />
+        <LinearLayout
+            android:id="@+id/cycle_row"
+            android:importantForAccessibility="no"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:labelFor="@id/cycle_colours"
+                android:text="@string/cycle_colours"
+                android:textAppearance="?attr/textAppearanceBodyLarge" />
+            <ImageButton
+                android:id="@+id/help_cycle_colours"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/actionBarItemBackground"
+                android:contentDescription="@string/help_cycle_description"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_help"
+                app:tint="?attr/colorOnSurfaceVariant" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/cycle_colours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:contentDescription="@string/cycle_colours" />
+        </LinearLayout>
+
         <com.google.android.material.chip.ChipGroup
             android:id="@+id/palette"
             android:layout_width="match_parent"
@@ -204,6 +280,29 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="16dp"
                 android:contentDescription="@string/setting_battery_icon" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/AODLed.SettingLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginTop="0dp"
+                android:layout_marginBottom="0dp"
+                android:text="@string/setting_system_aod" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/system_aod"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="@string/setting_system_aod" />
         </LinearLayout>
 
         <TextView
@@ -278,25 +377,28 @@
             <Button
                 android:id="@+id/filter_all"
                 style="?attr/materialButtonOutlinedStyle"
-                android:layout_width="0dp"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:paddingHorizontal="8dp"
                 android:text="@string/filter_all" />
 
             <Button
                 android:id="@+id/filter_allow"
                 style="?attr/materialButtonOutlinedStyle"
-                android:layout_width="0dp"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:paddingHorizontal="8dp"
                 android:text="@string/filter_allow" />
 
             <Button
                 android:id="@+id/filter_ignore"
                 style="?attr/materialButtonOutlinedStyle"
-                android:layout_width="0dp"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
+                android:paddingHorizontal="8dp"
                 android:text="@string/filter_ignore" />
         </com.google.android.material.button.MaterialButtonToggleGroup>
 
@@ -348,6 +450,14 @@
                 android:text="@string/off_unlock" />
         </com.google.android.material.button.MaterialButtonToggleGroup>
 
+        <Button
+            android:id="@+id/notification_timeout"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp" />
+
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -396,6 +506,8 @@
                 android:text="@string/dnd_ignore" />
         </com.google.android.material.button.MaterialButtonToggleGroup>
 
+    </LinearLayout>
+
         <Button
             android:id="@+id/test"
             style="?attr/materialButtonOutlinedStyle"
@@ -406,7 +518,22 @@
             android:layout_marginBottom="24dp"
             android:text="@string/test_notification" />
 
-    </LinearLayout>
+        <TextView
+            android:id="@+id/test_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/test_fix"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
     </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </LinearLayout>

@@ -3,7 +3,8 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:focusableInTouchMode="true">
 
     <TextView
         android:id="@+id/hint"
@@ -13,6 +14,16 @@
         android:paddingTop="8dp"
         android:textAppearance="?attr/textAppearanceBodyMedium"
         android:textColor="?attr/colorOnSurfaceVariant" />
+
+    <EditText
+        android:id="@+id/app_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:hint="@string/search_apps"
+        android:importantForAutofill="no"
+        android:inputType="textNoSuggestions"
+        android:singleLine="true" />
 
     <include
         android:id="@+id/all"

@@ -1,1 +1,1 @@
-A notification LED for phones without one, drawn on the always-on display
+See which apps need attention with a coloured light on your always-on display

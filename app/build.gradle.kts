@@ -20,16 +20,16 @@ if (keystore == null) tasks.matching { it.name == "assembleRelease" }.configureE
 }
 
 android {
-    namespace = "com.binaryunit.aodled"
+    namespace = "bz.grim.aodlight"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.binaryunit.aodled"
+        applicationId = "bz.grim.aodlight"
         minSdk = 31
         targetSdk = 35
-        versionCode = 5
+        versionCode = 15
         // F-Droid's update bot reads it from this file as text
-        versionName = "0.5"
+        versionName = "1.0.0"
     }
 
     signingConfigs {
@@ -62,9 +62,9 @@ android {
     }
 }
 
-// APKs come out as AODLed-<version>-<debug|release>.apk
+// APKs come out as AODLight-<version>-<debug|release>.apk
 base {
-    archivesName.set("AODLed-${android.defaultConfig.versionName}")
+    archivesName.set("AODLight-${android.defaultConfig.versionName}")
 }
 
 dependencies {
