@@ -4,7 +4,7 @@
 
 # AODLight
 
-Tell which app needs your attention while your phone is locked. AODLight puts a coloured notification light on your always-on display. Keep the phone’s own clock and icons visible, or let the light shine on a black screen.
+See which app needs your attention while your phone is locked. AODLight puts a coloured notification light on your always-on display. Keep the phone’s own clock and icons visible, or let the light shine on a black screen.
 
 <p>
   <a href="https://github.com/Grim1313/AODLight/releases/latest"><img src=".github/badges/github.png" alt="Download the APK from GitHub Releases" height="56"></a>
