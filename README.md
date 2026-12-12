@@ -39,12 +39,47 @@ It adds the following features:
   <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="30%" alt="Choosing notification colours for individual apps">
 </p>
 
-## Get started
+## AODLight quick guide
 
-1. On a phone running **Android 12 or later** with an always-on display, install the APK from [GitHub Releases](https://github.com/Grim1313/AODLight/releases/latest). For automatic update checks, open the Obtainium badge above.
-2. Turn on your phone’s always-on display. Open AODLight and tap any item in **Status** that needs attention. Notification access identifies the sending app, the accessibility service draws the light, and unrestricted battery use lets it keep working while the phone sleeps.
-3. Choose a style and tap **Adjust position & size** to place it. Tap **Test notification in 5 seconds**, then lock your phone. If the light stays dark, the test result shows which steps completed.
+### 1. Get started
 
-AODLight works locally. It has no internet permission and does not read notification text.
+AODLight requires Android 12 or later and a phone with an always-on display (AOD). Turn on your phone’s AOD, open AODLight and switch **Enabled** on. Switching it off pauses notification processing. Switching it back on checks which notifications are still active.
+
+Tap **Status** to see four checks: notification access, accessibility service, unrestricted battery use and the system AOD setting. Tap a row marked **Off** to open the relevant Android settings. If the AOD status is **Unknown**, check it in your phone’s settings.
+
+### 2. Choose how the light looks
+
+| Setting | What it does |
+| --- | --- |
+| **Style** | **Ring** draws a circle, **Dot** shows a single point, **Ripple** sends out expanding rings, and **Radar** shows a rotating sweep. **Edges** lights the screen border. **Cutout** follows the camera cutout on supported phones. |
+| **Animation** | **Off** keeps the light steady. **Pulse** lets you set the blink length, flashes per burst and pause between bursts. **Motion** animates the selected shape. Ripple and Radar always move. Dot supports steady light or pulsing. |
+| **Adjust position & size** | Drag to move the light and pinch to resize it. For **Edges**, pinching changes the border thickness. Use the arrows and **− / +** for one-pixel adjustments. **Reset** restores the current style’s default placement. **Done** saves your changes. |
+| **Show system AOD clock and icons** | Keep your phone’s clock and icons visible alongside the light. Switch this off to show the indicator on a black background. |
+| **Battery icon while charging** | Show a battery indicator while the phone is charging. |
+
+### 3. Set the colours
+
+| Setting | What it does |
+| --- | --- |
+| **App colours** | Use the colour from each app’s notification or icon. Open **Choose colours by app** to assign a colour to a specific app. Select **Automatic** to restore its default. |
+| **Fixed colour** | Use one colour for all apps. Pick a preset or tap **Custom** to adjust hue, saturation and brightness, or enter a hex code. |
+| **Cycle through notification colours** | When several apps have pending notifications, the light cycles through their colours. **Pulse** changes colour with each flash, **Ripple** after each burst of three rings, and other effects every three seconds. With cycling off, the light shows the newest eligible notification’s colour. |
+
+### 4. Choose which notifications light up
+
+| Setting | What it does |
+| --- | --- |
+| **Filter** | **All** allows every app. **Allow list** lets only selected apps light up. **Ignore list** lets you exclude selected apps. Silent and ongoing notifications, such as music playback or navigation, stay dark. |
+| **Include other profiles’ apps** | Make work profile and Private Space apps available in the filters and colour picker after their first eligible notification. Switching this off clears their saved filters and custom colours. |
+| **Light off** | **When dismissed** keeps the light on until you clear the notification. **On unlock** turns it off when you unlock the phone. A new eligible notification can light it again. |
+| **Light timeout** | Choose **5**, **15** or **30 minutes**, or **Unlimited**. A new eligible alert restarts the timer. |
+| **Do Not Disturb** | **Respect** lights up only for notifications that Android lets through. **Ignore** also shows the light for alerts silenced by Do Not Disturb. This setting only affects the light. |
+
+### 5. Test your setup
+
+Tap **Test notification in 5 seconds**, then lock your phone. After unlocking, check **Last test** to see whether the notification was sent and received, whether AOD was detected, and whether the app requested the light to be drawn. If a setting blocked the test, AODLight explains what needs attention.
+
+> [!NOTE]
+> AODLight works entirely on your device. It has no internet permission and does not read notification text.
 
  · [GPL-3.0-or-later license](LICENSE)
