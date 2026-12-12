@@ -20,9 +20,16 @@ Builds:
     gradle:
       - yes
 
+  - versionName: 1.0.1
+    versionCode: 17
+    commit: v1.0.1
+    subdir: app
+    gradle:
+      - yes
+
 AllowedAPKSigningKeys: 6cb921a9daec606377be77cbd3f607866c55ff65226e8b22fa01f584d58ca071
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.0.0
-CurrentVersionCode: 15
+CurrentVersion: 1.0.1
+CurrentVersionCode: 17

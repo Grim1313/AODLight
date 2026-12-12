@@ -27,9 +27,9 @@ android {
         applicationId = "bz.grim.aodlight"
         minSdk = 31
         targetSdk = 35
-        versionCode = 15
+        versionCode = 17
         // F-Droid's update bot reads it from this file as text
-        versionName = "1.0.0"
+        versionName = "1.0.1"
     }
 
     signingConfigs {

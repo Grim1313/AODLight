@@ -81,7 +81,9 @@ class SettingsActivity : AppCompatActivity() {
     private lateinit var customChip: Chip
     private lateinit var styleMenu: StyleMenu
     private var cutout: Path? = null
-    private var binding = false // true while syncing controls from cfg, so listeners don't save
+    // Android restores checked states before onResume loads cfg. Ignore those callbacks
+    // until syncControls has applied the saved preferences.
+    private var binding = true
 
     private val animations = mapOf(Animation.OFF to R.id.anim_off, Animation.PULSE to R.id.anim_pulse, Animation.MOTION to R.id.anim_motion)
     private val colourModes = mapOf(ColourMode.APP to R.id.colour_app, ColourMode.FIXED to R.id.colour_fixed)

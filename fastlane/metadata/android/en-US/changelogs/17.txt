@@ -1,0 +1,1 @@
+Fixed an issue where AODLight sometimes needed a second tap to open after a period of inactivity.
