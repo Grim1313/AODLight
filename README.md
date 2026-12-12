@@ -17,10 +17,13 @@ AODLight is an extended fork of [AODLed](https://github.com/7Ds7/AODLed) by Bina
 It adds the following features:
 - An option to keep the system’s always-on display clock and icons visible
 - Custom notification colours for individual apps
-- An option to cycle through the colours of pending notifications
+- An option to cycle through app colours when several apps have pending notifications
 - A configurable timeout for the notification light
 - Improved app lists with search and easier access to selected apps
-- A delayed test notification with diagnostic feedback
+- AOD detection on more devices and device-specific setup guidance
+- A delayed test notification with diagnostics
+- A pause in notification processing while AODLight is disabled
+- Recovery of pending alerts after a restart or reconnection, with timeout and unlock settings preserved
 
 ## Make the light yours
 
