@@ -15,7 +15,7 @@ Tell which app needs your attention while your phone is locked. AODLight puts a 
 
 AODLight is an extended fork of [AODLed](https://github.com/7Ds7/AODLed) by BinaryUnit.
 It adds the following features:
-- An option to keep the system’s always-on display clock and icons visible
+- **An option to keep the system’s always-on display clock and icons visible**
 - Custom notification colours for individual apps
 - An option to cycle through app colours when several apps have pending notifications
 - A configurable timeout for the notification light
