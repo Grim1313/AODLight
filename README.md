@@ -11,6 +11,17 @@ Tell which app needs your attention while your phone is locked. AODLight puts a 
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2FGrim1313%2FAODLight"><img src=".github/badges/obtainium.png" alt="Get it on Obtainium" height="56"></a>
 </p>
 
+## Project
+
+AODLight is an extended fork of [AODLed](https://github.com/7Ds7/AODLed) by BinaryUnit.
+It adds the following features:
+- An option to keep the system’s always-on display clock and icons visible
+- Custom notification colours for individual apps
+- An option to cycle through the colours of pending notifications
+- A configurable timeout for the notification light
+- Improved app lists with search and easier access to selected apps
+- A delayed test notification with diagnostic feedback
+
 ## Make the light yours
 
 - **Recognise the app by colour.** Give your messenger a green light and your calendar a blue one, use the colours from their notifications, or pick one colour for everything. When several apps are waiting, show the newest colour or cycle through them.
@@ -33,6 +44,4 @@ Tell which app needs your attention while your phone is locked. AODLight puts a 
 
 AODLight works locally. It has no internet permission and does not read notification text.
 
-## Project
-
-AODLight is an extended fork of **AODLed** by BinaryUnit. This fork adds the option to keep the system AOD clock visible, per-app colour overrides, cycling through pending notification colours, a light timeout and a delayed test with diagnostics. [Original project](https://github.com/7Ds7/AODLed) · [GPL-3.0-or-later license](LICENSE)
+ · [GPL-3.0-or-later license](LICENSE)
